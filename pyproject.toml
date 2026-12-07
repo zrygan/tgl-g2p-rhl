@@ -1,0 +1,17 @@
+[project]
+name = "tgl-g2p-rhl"
+version = "0.1.0"
+description = "Reducible-loss data selection for Filipino/Tagalog grapheme-to-phoneme conversion with ByT5-small."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "numpy",
+    "torch",
+    "transformers",
+]
+
+[dependency-groups]
+dev = ["ruff>=0.15.12"]
+
+
