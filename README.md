@@ -1,10 +1,10 @@
-# Reducible-Loss Data Selection for Filipino Grapheme-to-Phoneme Conversion
+# Reducible-Loss Data Selection for Filipino/Tagalog Grapheme-to-Phoneme Conversion
 
 Zhean Ganituen
 
 This is an independent research project. See the blog posts related to this project:
-[Reducible Loss, Part 1: What Bob Got Wrong but Can Still Learn](https://zrygan.github.io/pages/blog/zrygan_0003.html)
-· [Reducible Loss, Part 2: Ginger Goes Back to Class](https://zrygan.github.io/pages/blog/zrygan_0004.html)
+[Part 1](https://zrygan.github.io/pages/blog/zrygan_0003.html)
+· [Part 2](https://zrygan.github.io/pages/blog/zrygan_0004.html)
 
 Model: [`zrygan/byt5-small-tgl-g2p`](https://huggingface.co/zrygan/byt5-small-tgl-g2p/)
 
