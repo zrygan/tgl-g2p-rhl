@@ -6,8 +6,7 @@ This is an independent research project. See the blog posts related to this proj
 [Reducible Loss, Part 1: What Bob Got Wrong but Can Still Learn](https://zrygan.github.io/pages/blog/zrygan_0003.html)
 · [Reducible Loss, Part 2: Ginger Goes Back to Class](https://zrygan.github.io/pages/blog/zrygan_0004.html)
 
-Model: [`zrygan/tgl-g2p-byt5`](https://huggingface.co/zrygan/tgl-g2p-byt5/)
-· DOI: [`10.57967/hf/12230`](https://doi.org/10.57967/hf/12230)
+Model: [`zrygan/byt5-small-tgl-g2p`](https://huggingface.co/zrygan/byt5-small-tgl-g2p/)
 
 ## Abstract
 
@@ -94,8 +93,8 @@ and phonemes it already has, split by spelling).
 
 ```python
 from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
-tok = AutoTokenizer.from_pretrained("zrygan/tgl-g2p-byt5")
-model = AutoModelForSeq2SeqLM.from_pretrained("zrygan/tgl-g2p-byt5").eval()
+tok = AutoTokenizer.from_pretrained("zrygan/byt5-small-tgl-g2p")
+model = AutoModelForSeq2SeqLM.from_pretrained("zrygan/byt5-small-tgl-g2p").eval()
 word = "kumusta".lower()
 ids = tok(word, return_tensors="pt").input_ids
 out = model.generate(ids, max_new_tokens=64, num_beams=1, do_sample=False)
@@ -127,8 +126,8 @@ Usage
 
 ```python
 from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
-tok = AutoTokenizer.from_pretrained("zrygan/tgl-g2p-byt5")
-model = AutoModelForSeq2SeqLM.from_pretrained("zrygan/tgl-g2p-byt5").eval()
+tok = AutoTokenizer.from_pretrained("zrygan/byt5-small-tgl-g2p")
+model = AutoModelForSeq2SeqLM.from_pretrained("zrygan/byt5-small-tgl-g2p").eval()
 word = "kumusta".lower()
 ids = tok(word, return_tensors="pt").input_ids
 out = model.generate(ids, max_new_tokens=64, num_beams=1, do_sample=False)
@@ -141,11 +140,10 @@ If you use our model remember to cite:
 ```bibtex
 @misc{ganituen2026tglg2pbyt5,
   author       = {Ganituen, Zhean},
-  title        = {tgl-g2p-byt5: Filipino (Tagalog) Grapheme-to-Phoneme with ByT5-small},
+  title        = {byt5-small-tgl-g2p: Filipino (Tagalog) Grapheme-to-Phoneme with ByT5-small},
   year         = {2026},
   publisher    = {Hugging Face},
-  doi          = {10.57967/hf/12230},
-  url          = {https://huggingface.co/zrygan/tgl-g2p-byt5}
+  url          = {https://huggingface.co/zrygan/byt5-small-tgl-g2p/}
 }
 ```
 
